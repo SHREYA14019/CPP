@@ -1,6 +1,18 @@
 #include<iostream>
 using namespace std;
+/*
+void hii(string name,int age){
+        cout<<"Happy birthday "<<name<<endl;
+        cout<<"You are "<<age<<" years old now!!"<<endl;    
+    }
+        */
 
+        double 
+        
+         square(double length){
+
+           return length*length;
+        }
 int main() {
   //  cout << "Hello World!" << endl;
   /*if statements*/
@@ -211,5 +223,19 @@ int main() {
     }
 */
 
-    
+
+//function= a block of code
+
+/*
+string name="shreya";
+    int age=20;
+   hii(name,age);
+*/
+
+
+
+//return function 
+    double length=0.5;
+    square(length);
+
 }
